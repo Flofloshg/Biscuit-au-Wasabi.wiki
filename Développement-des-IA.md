@@ -25,6 +25,7 @@ Parmi les objets fixes nous avons:
 -	Boost (joue deux fois au lieu d'un 2-3 tour)
 -	Saut (saute un mur , deux utilisations)
 -	Aimant (attire les boules rayon 1 case 2 tours)
+-       Bouclier ( utilisable 2 fois)
 
 Il faut savoir que la plupart des objets sont utilisés intantanéments  mis à part la bombe et le saut(utilisé lorsque le joueur décide de franchir un mur) .
 
